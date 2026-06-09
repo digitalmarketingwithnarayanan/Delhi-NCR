@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elderly Care in Delhi NCR | Trusted Caretakers & Home Attendants | Helpee</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Helvetica Neue',Arial,sans-serif;color:#2d2d2d;background:#fff;line-height:1.6;font-size:15px}
+
+/* NAV */
+.nav{background:#fff;border-bottom:1px solid #e8e8e8;padding:12px 5%;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:200;box-shadow:0 1px 4px rgba(0,0,0,0.06)}
+.nav-logo{display:flex;align-items:center;gap:4px}
+.nav-logo img{height:44px;width:auto}
+.nav-logo-tm{font-size:0.6rem;font-weight:700;color:#555;margin-top:-16px;align-self:flex-start}
+.nav-links{display:flex;gap:28px;align-items:center}
+.nav-links a{text-decoration:none;color:#333;font-size:0.88rem;font-weight:500}
+.nav-links a:hover{color:#0073e6}
+.nav-btns{display:flex;gap:10px}
+.btn-wa{background:#25D366;color:#fff;padding:9px 20px;border-radius:6px;font-size:0.85rem;font-weight:600;text-decoration:none;white-space:nowrap}
+.btn-call{background:#0073e6;color:#fff;padding:9px 20px;border-radius:6px;font-size:0.85rem;font-weight:600;text-decoration:none;white-space:nowrap}
+
+/* HERO */
+.hero{background:linear-gradient(135deg,#003580 0%,#0055b8 50%,#0073e6 100%);padding:56px 5% 60px;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}
+.hero-left h1{font-size:clamp(1.7rem,3.2vw,2.6rem);font-weight:800;color:#fff;line-height:1.18;margin-bottom:10px}
+.hero-left p{font-size:1rem;color:rgba(255,255,255,0.82);margin-bottom:28px;max-width:480px}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:32px}
+.btn-hero-wa{background:#25D366;color:#fff;padding:12px 26px;border-radius:7px;font-size:0.95rem;font-weight:700;text-decoration:none}
+.btn-hero-call{background:transparent;color:#fff;border:2px solid rgba(255,255,255,0.55);padding:12px 26px;border-radius:7px;font-size:0.95rem;font-weight:600;text-decoration:none}
+.hero-badges{display:flex;gap:16px;flex-wrap:wrap}
+.hero-badge-item{background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.25);color:#fff;font-size:0.78rem;font-weight:600;padding:6px 14px;border-radius:20px;white-space:nowrap}
+.hero-right{display:flex;flex-direction:column;align-items:center;gap:10px}
+.hero-image-main{width:220px;border-radius:16px;object-fit:cover}
+.hero-mini-badges{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.hero-mini-badges img{width:90px;height:auto;border-radius:8px;background:rgba(255,255,255,0.1);padding:4px}
+
+/* INTRO SERVICE CARDS */
+.service-intro{padding:52px 5%;background:#fff}
+.service-intro h2{font-size:1.5rem;font-weight:800;color:#1a1a1a;text-align:center;margin-bottom:36px}
+.service-intro-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:900px;margin:0 auto 28px}
+.svc-intro-card{text-align:center;border:1.5px solid #e0e7f5;border-radius:12px;padding:24px 16px 20px;transition:border-color 0.2s,box-shadow 0.2s}
+.svc-intro-card:hover{border-color:#0073e6;box-shadow:0 6px 20px rgba(0,115,230,0.1)}
+.svc-intro-img{width:100px;height:140px;object-fit:cover;border-radius:8px;margin-bottom:12px}
+.svc-intro-name{font-size:0.85rem;font-weight:700;color:#1a1a1a;line-height:1.3;margin-bottom:10px}
+.svc-intro-link{display:inline-block;font-size:0.8rem;color:#0073e6;font-weight:600;text-decoration:none}
+.enquire-btn-wrap{text-align:center}
+.btn-enquire{background:#0073e6;color:#fff;padding:13px 36px;border-radius:8px;font-size:0.95rem;font-weight:700;text-decoration:none;display:inline-block}
+
+/* CARE SECTION */
+.care-section{padding:52px 5%;background:#f5f7ff}
+.care-section h2{font-size:1.5rem;font-weight:800;color:#1a1a1a;margin-bottom:6px}
+.care-section .care-sub{font-size:0.9rem;color:#555;margin-bottom:32px;max-width:580px}
+.care-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.care-card{background:#fff;border-radius:12px;padding:24px 20px;border:1.5px solid #e0e7f5}
+.care-card-header{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.care-icon{width:56px;height:56px;border-radius:10px;background:#e8f0fb;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.care-icon img{width:44px;height:44px;object-fit:contain}
+.care-card-name{font-size:1rem;font-weight:700;color:#1a1a1a;line-height:1.3}
+.care-features{list-style:none;margin-bottom:14px}
+.care-features li{font-size:0.82rem;color:#444;padding:3px 0 3px 18px;position:relative;line-height:1.5}
+.care-features li::before{content:'✔';color:#0073e6;position:absolute;left:0;top:4px;font-size:0.72rem}
+.care-price{font-size:0.83rem;font-weight:700;color:#e05a00;margin-bottom:4px}
+.addons-box{background:#f0f4ff;border-radius:8px;padding:12px 14px;margin-top:12px}
+.addons-title{font-size:0.78rem;font-weight:700;color:#333;margin-bottom:6px}
+.addons-list{display:flex;gap:8px;flex-wrap:wrap}
+.addon-tag{background:#fff;border:1px solid #d0d9f0;border-radius:14px;padding:3px 10px;font-size:0.75rem;color:#444}
+.addons-note{font-size:0.72rem;color:#777;margin-top:6px;line-height:1.4}
+.request-care-btn{display:block;text-align:center;background:#0073e6;color:#fff;padding:12px;border-radius:8px;font-weight:700;font-size:0.9rem;text-decoration:none;margin-top:16px}
+
+/* FOCUS AREAS — new section */
+.focus-areas{padding:52px 5%;background:#fff}
+.focus-areas h2{font-size:1.5rem;font-weight:800;color:#1a1a1a;margin-bottom:6px}
+.focus-sub{font-size:0.9rem;color:#555;margin-bottom:32px;max-width:580px}
+.areas-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.area-card{background:#f5f7ff;border-radius:12px;padding:22px 20px;border:1.5px solid #dce5f5;transition:border-color 0.2s}
+.area-card:hover{border-color:#0073e6}
+.area-tag{display:inline-block;background:#dce8ff;color:#0055b8;font-size:0.7rem;font-weight:700;text-transform:uppercase;letter-spacing:0.07em;padding:3px 10px;border-radius:20px;margin-bottom:8px}
+.area-name{font-size:1.05rem;font-weight:800;color:#1a1a1a;margin-bottom:5px}
+.area-localities{font-size:0.82rem;color:#666;line-height:1.6;margin-bottom:8px}
+.area-benefit{font-size:0.82rem;color:#0073e6;font-weight:600}
+.area-benefit::before{content:'✔  '}
+
+/* FORM */
+.form-section{padding:52px 5%;background:#f5f7ff}
+.form-section h2{font-size:1.4rem;font-weight:800;color:#1a1a1a;text-align:center;margin-bottom:6px}
+.form-section .form-desc{text-align:center;font-size:0.88rem;color:#666;margin-bottom:28px}
+.form-wrap{max-width:600px;margin:0 auto;background:#fff;border-radius:14px;padding:36px 32px;border:1.5px solid #dce5f5;box-shadow:0 4px 20px rgba(0,85,184,0.06)}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fg{margin-bottom:14px}
+.fg label{display:block;font-size:0.78rem;font-weight:700;color:#444;margin-bottom:5px;text-transform:uppercase;letter-spacing:0.04em}
+.fg input,.fg select,.fg textarea{width:100%;padding:11px 13px;border:1.5px solid #d8e0f0;border-radius:7px;font-size:0.88rem;font-family:inherit;color:#1a1a1a;background:#fff;outline:none;transition:border-color 0.2s}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:#0073e6}
+.fg select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='7'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23777' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center}
+.btn-rcb{width:100%;background:#0073e6;color:#fff;border:none;padding:13px;border-radius:8px;font-size:1rem;font-weight:700;cursor:pointer;margin-top:4px;transition:background 0.2s}
+.btn-rcb:hover{background:#005bbf}
+.form-note{text-align:center;font-size:0.72rem;color:#aaa;margin-top:8px}
+
+/* WHY CHOOSE */
+.why-section{padding:52px 5%;background:#fff}
+.why-section h2{font-size:1.5rem;font-weight:800;color:#1a1a1a;text-align:center;margin-bottom:32px}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.why-card{padding:22px 18px;border:1.5px solid #e0e7f5;border-radius:12px;background:#fff}
+.why-icon-img{width:52px;height:52px;object-fit:contain;margin-bottom:12px}
+.why-title{font-size:0.95rem;font-weight:700;color:#1a1a1a;margin-bottom:6px;line-height:1.3}
+.why-desc{font-size:0.82rem;color:#666;line-height:1.65}
+
+/* REVIEWS */
+.reviews-section{padding:52px 5%;background:#f5f7ff}
+.reviews-section h2{font-size:1.5rem;font-weight:800;color:#1a1a1a;margin-bottom:28px}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.review-card{background:#fff;border-radius:12px;padding:20px 18px;border:1.5px solid #e0e7f5}
+.review-stars-img{width:90px;margin-bottom:10px}
+.review-quote{font-size:1.4rem;color:#0073e6;font-weight:700;margin-bottom:4px;line-height:1}
+.review-text{font-size:0.83rem;color:#444;line-height:1.7;margin-bottom:14px}
+.reviewer{display:flex;align-items:center;gap:10px}
+.reviewer-img{width:40px;height:40px;border-radius:50%;object-fit:cover}
+.reviewer-name{font-size:0.85rem;font-weight:700;color:#1a1a1a}
+.reviewer-city{font-size:0.78rem;color:#888}
+.view-more-reviews{display:inline-block;margin-top:20px;background:#0073e6;color:#fff;padding:11px 24px;border-radius:7px;font-size:0.85rem;font-weight:700;text-decoration:none}
+
+/* APP */
+.app-section{padding:52px 5%;background:#fff}
+.app-section h2{font-size:1.5rem;font-weight:800;color:#1a1a1a;margin-bottom:6px}
+.app-sub{font-size:0.9rem;color:#555;margin-bottom:32px}
+.app-steps-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.app-step{text-align:center;padding:20px 12px;border:1.5px solid #e0e7f5;border-radius:12px;background:#f5f7ff}
+.app-step-icon{width:48px;height:48px;object-fit:contain;margin:0 auto 12px}
+.app-step-title{font-size:0.82rem;font-weight:700;color:#1a1a1a;margin-bottom:5px;line-height:1.3}
+.app-step-desc{font-size:0.75rem;color:#666;line-height:1.5}
+
+/* SEO TEXT */
+.seo-section{padding:48px 5%;background:#fff}
+.seo-section h2{font-size:1.3rem;font-weight:800;color:#1a1a1a;margin-bottom:14px}
+.seo-section h3{font-size:1rem;font-weight:700;color:#1a1a1a;margin:18px 0 6px}
+.seo-section h4{font-size:0.88rem;font-weight:700;color:#1a1a1a;margin:12px 0 4px}
+.seo-section p{font-size:0.85rem;color:#555;line-height:1.75;margin-bottom:10px}
+.seo-section ul{list-style:none;margin-bottom:10px}
+.seo-section ul li{font-size:0.85rem;color:#555;line-height:1.7;padding-left:16px;position:relative}
+.seo-section ul li::before{content:'•';position:absolute;left:0;color:#0073e6}
+
+/* FAQ */
+.faq-section{padding:48px 5%;background:#f5f7ff}
+.faq-section h2{font-size:1.4rem;font-weight:800;color:#1a1a1a;margin-bottom:24px}
+.faq-item{background:#fff;border-radius:10px;margin-bottom:10px;border:1.5px solid #e0e7f5;overflow:hidden}
+.faq-q{padding:16px 18px;font-size:0.9rem;font-weight:700;color:#1a1a1a;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.faq-q::after{content:'+';font-size:1.2rem;color:#0073e6;flex-shrink:0;font-weight:400}
+.faq-item.open .faq-q::after{content:'−'}
+.faq-a{padding:0 18px 16px;font-size:0.83rem;color:#555;line-height:1.7;display:none}
+.faq-item.open .faq-a{display:block}
+
+/* FOOTER */
+footer{background:#1a1a2e;padding:44px 5% 24px;color:#aaa}
+.footer-top{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:36px;margin-bottom:32px;padding-bottom:32px;border-bottom:1px solid #2a2a44}
+.footer-logo-wrap{display:flex;align-items:center;gap:4px;margin-bottom:12px}
+.footer-logo-wrap img{height:38px;filter:brightness(0) invert(1);opacity:0.9}
+.footer-logo-tm{font-size:0.55rem;font-weight:700;color:#aaa;align-self:flex-start;margin-top:-10px}
+.footer-tagline{font-size:0.83rem;line-height:1.65;margin-bottom:14px;max-width:260px}
+.footer-contact p{font-size:0.8rem;margin-bottom:6px}
+.footer-contact a{color:#5ba3f5;text-decoration:none}
+.footer-social{display:flex;gap:8px;margin-top:14px}
+.footer-social img{width:26px;height:26px;border-radius:4px;filter:brightness(0) invert(1);opacity:0.7}
+.footer-col h4{font-size:0.78rem;font-weight:700;color:#fff;text-transform:uppercase;letter-spacing:0.08em;margin-bottom:12px}
+.footer-col ul{list-style:none}
+.footer-col ul li{margin-bottom:7px}
+.footer-col ul li a{color:#aaa;text-decoration:none;font-size:0.8rem;transition:color 0.2s}
+.footer-col ul li a:hover{color:#fff}
+.footer-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:0.76rem}
+
+/* FLOAT */
+.float-wa{position:fixed;bottom:22px;right:22px;background:#25D366;color:#fff;width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.4rem;text-decoration:none;box-shadow:0 4px 14px rgba(37,211,102,0.4);z-index:300;transition:transform 0.2s}
+.float-wa:hover{transform:scale(1.1)}
+
+/* RESPONSIVE */
+@media(max-width:960px){
+  .hero{grid-template-columns:1fr}.hero-right{display:none}
+  .service-intro-grid{grid-template-columns:repeat(2,1fr)}
+  .care-cards,.why-grid,.reviews-grid{grid-template-columns:1fr}
+  .areas-grid{grid-template-columns:1fr}
+  .app-steps-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-top{grid-template-columns:1fr 1fr}
+  .frow{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+  .service-intro-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-top{grid-template-columns:1fr}
+  .nav-links{display:none}
+  .app-steps-grid{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-logo">
+    <img src="https://static.wixstatic.com/media/6158ef_069239e802ea4cde90688d857dcff5d1~mv2.png/v1/fill/w_103,h_50,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/6158ef_069239e802ea4cde90688d857dcff5d1~mv2.png" alt="Helpee">
+    <span class="nav-logo-tm">TM</span>
+  </div>
+  <div class="nav-links">
+    <a href="#">Services</a>
+    <a href="#">Select City</a>
+    <a href="#">Other Services</a>
+    <a href="#">Join Us</a>
+    <a href="#">About Us</a>
+    <a href="#">Contact Us</a>
+  </div>
+  <div class="nav-btns">
+    <a href="https://wa.me/919043943995" class="btn-wa">WhatsApp Us</a>
+    <a href="tel:+919003330286" class="btn-call">Call Us</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-left">
+    <h1>Elderly Care in Delhi NCR with Trusted Caretakers and Home Attendants</h1>
+    <p>Get affordable, trained home attendants, nurses, and palliative care across South Delhi, Dwarka–Janakpuri, Gurugram, and Noida.</p>
+    <div class="hero-btns">
+      <a href="https://wa.me/919043943995" class="btn-hero-wa">WhatsApp Us</a>
+      <a href="tel:+919003330286" class="btn-hero-call">Call Us</a>
+    </div>
+    <div class="hero-badges">
+      <span class="hero-badge-item">⚡ Quick Deployment</span>
+      <span class="hero-badge-item">💬 Live Chat</span>
+      <span class="hero-badge-item">✅ Certified Caregivers</span>
+      <span class="hero-badge-item">🔄 Free Replacement</span>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img class="hero-image-main" src="https://static.wixstatic.com/media/cf6559_4ecd4d1b13884989a564700ad4764193~mv2.png/v1/fill/w_270,h_373,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Hero%20image%20Delhi.png" alt="Elder care Delhi">
+    <div class="hero-mini-badges">
+      <img src="https://static.wixstatic.com/media/cf6559_830e745eec0f4178902970aff67f81ee~mv2.png/v1/fill/w_201,h_168,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Google%20ratings.png" alt="Google Ratings">
+      <img src="https://static.wixstatic.com/media/cf6559_ed1597fbdb1a4687aec3a3c4f4a7ee1a~mv2.png/v1/fill/w_201,h_192,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Caregivers.png" alt="Caregivers">
+    </div>
+  </div>
+</div>
+
+<!-- SERVICE INTRO -->
+<section class="service-intro">
+  <h2>Personalised At-Home Care for Elders</h2>
+  <div class="service-intro-grid">
+    <div class="svc-intro-card">
+      <img class="svc-intro-img" src="https://static.wixstatic.com/media/cf6559_30508ab80557491487e28938761c9789~mv2.png/v1/fill/w_134,h_206,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Caregiver.png" alt="Caregiver Services">
+      <div class="svc-intro-name">Caregiver Services</div>
+      <a href="#" class="svc-intro-link">View More</a>
+    </div>
+    <div class="svc-intro-card">
+      <img class="svc-intro-img" src="https://static.wixstatic.com/media/cf6559_c73a88f56cb74f0193bcb58e699fd17b~mv2.png/v1/fill/w_155,h_206,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Nursing%20%20Caregiver.png" alt="Nursing Caregiver">
+      <div class="svc-intro-name">Nursing Caregiver Services</div>
+      <a href="#" class="svc-intro-link">View More</a>
+    </div>
+    <div class="svc-intro-card">
+      <img class="svc-intro-img" src="https://static.wixstatic.com/media/cf6559_a0dd9edaf68e4225ba0818de072bac07~mv2.png/v1/fill/w_145,h_206,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Nursing%20%20Services.png" alt="Home Nursing">
+      <div class="svc-intro-name">Home Nursing Services</div>
+      <a href="#" class="svc-intro-link">View More</a>
+    </div>
+    <div class="svc-intro-card">
+      <img class="svc-intro-img" src="https://static.wixstatic.com/media/cf6559_1c48617faf854863bd30087daeef9a3a~mv2.png/v1/fill/w_161,h_206,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/cf6559_1c48617faf854863bd30087daeef9a3a~mv2.png" alt="Travel Assistance">
+      <div class="svc-intro-name">Travel Assistants</div>
+      <a href="#request-care" class="svc-intro-link">View More</a>
+    </div>
+  </div>
+  <div class="enquire-btn-wrap">
+    <a href="#request-care" class="btn-enquire">Enquire Now</a>
+  </div>
+</section>
+
+<!-- EXPERIENCED CAREGIVERS (Non-Medical) -->
+<section class="care-section">
+  <h2>Experienced Caregivers (Non-Medical Care)</h2>
+  <p class="care-sub">Our expert caregivers are dedicated to providing daily assistance that prioritises comfort, dignity, and personalised care.</p>
+  <div class="care-cards">
+    <div class="care-card">
+      <div class="care-card-header">
+        <div class="care-icon"><img src="https://static.wixstatic.com/media/cf6559_3337000fb7ec41a69e4c6fb1993ab0af~mv2.png/v1/fill/w_77,h_77,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Hygiene%20Care.png" alt="Hygiene Care"></div>
+        <div class="care-card-name">Hygiene Services</div>
+      </div>
+      <ul class="care-features">
+        <li>Toileting Support</li>
+        <li>Diaper Changing</li>
+        <li>Bathing Assistance</li>
+        <li>Personal Grooming</li>
+        <li>Shaving</li>
+        <li>Nail Trimming</li>
+      </ul>
+      <div class="care-price">₹800 &nbsp;·&nbsp; 2 Hours</div>
+      <a href="#request-care" class="request-care-btn">Request Care</a>
+    </div>
+    <div class="care-card">
+      <div class="care-card-header">
+        <div class="care-icon"><img src="https://static.wixstatic.com/media/cf6559_2d1cacf6d49e47af839fd09ea83ef25c~mv2.png/v1/fill/w_77,h_77,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Basic%20Care.png" alt="Basic Care"></div>
+        <div class="care-card-name">Basic Caregiver</div>
+      </div>
+      <ul class="care-features">
+        <li>Mobility Assistance</li>
+        <li>Daily Living Assistance</li>
+        <li>Meal Feeding</li>
+        <li>Medication Reminder</li>
+        <li>Elder's Room Housekeeping</li>
+        <li>Companionship</li>
+      </ul>
+      <div class="care-price">₹1,250 / 10 Hours &nbsp;·&nbsp; ₹1,500 / 24 Hours</div>
+      <div class="addons-box">
+        <div class="addons-title">Additional Add-Ons</div>
+        <div class="addons-list">
+          <span class="addon-tag">Cooking</span>
+          <span class="addon-tag">Light housekeeping</span>
+          <span class="addon-tag">Elder support</span>
+          <span class="addon-tag">Cloth washing</span>
+        </div>
+        <div class="addons-note">ℹ️ Additional charges apply for add-ons based on service hours.</div>
+      </div>
+      <a href="#request-care" class="request-care-btn">Request Care</a>
+    </div>
+    <div class="care-card">
+      <div class="care-card-header">
+        <div class="care-icon"><img src="https://static.wixstatic.com/media/cf6559_fcef08b6403f47c18300f1781e2fa22e~mv2.png/v1/fill/w_76,h_76,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Personal%20Care.png" alt="Personal Care"></div>
+        <div class="care-card-name">Personal Caregiver</div>
+      </div>
+      <ul class="care-features">
+        <li>Personal Hygiene and Grooming</li>
+        <li>Diaper Changer</li>
+        <li>Meal Feeding Assistance</li>
+        <li>Medication Reminder</li>
+        <li>Toileting Support</li>
+        <li>Elder's Room Housekeeping</li>
+        <li>Companionship</li>
+      </ul>
+      <div class="care-price">₹1,350 / 10 Hours &nbsp;·&nbsp; ₹1,600 / 24 Hours</div>
+      <a href="#request-care" class="request-care-btn">Request Care</a>
+    </div>
+  </div>
+</section>
+
+<!-- NURSING CAREGIVERS -->
+<section class="care-section" style="background:#fff">
+  <h2>Nursing Caregivers (Home Nursing/Patient Care)</h2>
+  <p class="care-sub">Benefits of Helpee Home Nursing Services — Medical Assistance, Patient Monitoring, Personalised Attention.</p>
+  <div class="care-cards">
+    <div class="care-card">
+      <div class="care-card-header">
+        <div class="care-icon"><img src="https://static.wixstatic.com/media/cf6559_cf0ce9282a46443fb8854476ef664dfe~mv2.png/v1/fill/w_76,h_76,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Nurse%20Visit.png" alt="Nurse Visit"></div>
+        <div class="care-card-name">Nurse Visit</div>
+      </div>
+      <ul class="care-features">
+        <li>Injection or Intravenous (IV) Medication</li>
+        <li>Assisting With Catheters, Oxygen Equipment, or Feeding Tubes</li>
+        <li>Home Assessment</li>
+        <li>Wound Care</li>
+        <li>Nebulization</li>
+      </ul>
+      <div class="care-price">₹650 – ₹1,200 &nbsp;·&nbsp; Per Visit</div>
+      <a href="#request-care" class="request-care-btn">Request Care</a>
+    </div>
+    <div class="care-card">
+      <div class="care-card-header">
+        <div class="care-icon"><img src="https://static.wixstatic.com/media/cf6559_f36d568e7190490dae7f6cc3e5b7acb6~mv2.png/v1/fill/w_76,h_76,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Critical%20Care%20Nursing.png" alt="Critical Care"></div>
+        <div class="care-card-name">Critical Care Nursing</div>
+      </div>
+      <ul class="care-features">
+        <li>Post Operative Care</li>
+        <li>Patient Monitoring and Assessment</li>
+        <li>Managing Life Support Equipment</li>
+        <li>Emergency Response and Intervention</li>
+        <li>Ensuring Patient Safety</li>
+      </ul>
+      <div class="care-price">₹1,850 / 10 Hours &nbsp;·&nbsp; ₹2,550 / 24 Hours</div>
+      <a href="#request-care" class="request-care-btn">Request Care</a>
+    </div>
+    <div class="care-card">
+      <div class="care-card-header">
+        <div class="care-icon"><img src="https://static.wixstatic.com/media/cf6559_4260c7ea51184037a7c941598e8a0a38~mv2.png/v1/fill/w_76,h_76,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Home%20Nursing%20Care.png" alt="Home Nursing"></div>
+        <div class="care-card-name">Home Nursing Care</div>
+      </div>
+      <ul class="care-features">
+        <li>Nursing Caregiving</li>
+        <li>Medicine Administration</li>
+        <li>Mobility Support</li>
+        <li>Vital Monitoring</li>
+        <li>Urinary Catheterisation Care</li>
+        <li>Palliative &amp; Hospice Care At Home</li>
+        <li>Wound Care &amp; Stroke Rehabilitation</li>
+      </ul>
+      <div class="care-price">₹1,450 / 10 Hours &nbsp;·&nbsp; ₹1,650 / 24 Hours</div>
+      <a href="#request-care" class="request-care-btn">Request Care</a>
+    </div>
+  </div>
+</section>
+
+<!-- COMPANION CARE -->
+<section class="care-section">
+  <h2>Companion Care Services for Your Loved Ones</h2>
+  <p class="care-sub">Reliable companions during hospital stays and travel — coordinating care and ensuring comfort at every step.</p>
+  <div class="care-cards" style="grid-template-columns:repeat(2,1fr);max-width:720px">
+    <div class="care-card">
+      <div class="care-card-header">
+        <div class="care-icon"><img src="https://static.wixstatic.com/media/cf6559_65ed967c87524b86bc445f554cef8cb3~mv2.png/v1/fill/w_76,h_76,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Hospital%20Attendants.png" alt="Hospital Attendants"></div>
+        <div class="care-card-name">Hospital Attendants</div>
+      </div>
+      <ul class="care-features">
+        <li>Co-ordinating With Hospital Staff</li>
+        <li>Co-ordinating With Doctors</li>
+        <li>Co-ordinating With Guardians</li>
+        <li>Emergency Response and Intervention</li>
+        <li>Meal Feeding Assistance</li>
+      </ul>
+      <div class="care-price">₹1,200 / 10 Hours &nbsp;·&nbsp; ₹1,500 / 24 Hours</div>
+      <a href="#request-care" class="request-care-btn">Request Care</a>
+    </div>
+    <div class="care-card">
+      <div class="care-card-header">
+        <div class="care-icon"><img src="https://static.wixstatic.com/media/cf6559_f86d997d7e834ba7a03fe562ded16d06~mv2.png/v1/fill/w_76,h_76,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Travel%20Assistance.png" alt="Travel Assistance"></div>
+        <div class="care-card-name">Travel Assistance</div>
+      </div>
+      <ul class="care-features">
+        <li>Making Travel Arrangements</li>
+        <li>Co-ordinating With Guardians</li>
+        <li>Mobility Assistance</li>
+        <li>Meal Feeding Assistance</li>
+        <li>Medication Reminder</li>
+        <li>Ensuring Comfort at all Times</li>
+      </ul>
+      <div class="care-price">₹1,200 / 10 Hours &nbsp;·&nbsp; ₹2,000 / 24 Hours</div>
+      <a href="#request-care" class="request-care-btn">Request Care</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOCUS AREAS (NEW — from expansion plan) -->
+<section class="focus-areas">
+  <h2>Areas We Serve in Delhi NCR</h2>
+  <p class="focus-sub">We operate across 4 priority clusters — concentrating our verified caregivers and nursing staff where demand is highest so your loved one gets help fast.</p>
+  <div class="areas-grid">
+    <div class="area-card">
+      <span class="area-tag">South Delhi</span>
+      <div class="area-name">South Delhi Premium</div>
+      <div class="area-localities">Vasant Kunj · Saket · Greater Kailash · Green Park · Defence Colony</div>
+      <div class="area-benefit">High caregiver density — fastest deployment in Delhi</div>
+    </div>
+    <div class="area-card">
+      <span class="area-tag">West Delhi</span>
+      <div class="area-name">Dwarka – Janakpuri</div>
+      <div class="area-localities">Dwarka · Janakpuri · Uttam Nagar · Palam · Mahavir Enclave</div>
+      <div class="area-benefit">Large residential workforce base with strong connectivity</div>
+    </div>
+    <div class="area-card">
+      <span class="area-tag">Gurugram</span>
+      <div class="area-name">Gurugram Premium</div>
+      <div class="area-localities">Golf Course Road · DLF Phase 1–5 · Sushant Lok · South City 1</div>
+      <div class="area-benefit">Highest-revenue cluster, dedicated nursing team</div>
+    </div>
+    <div class="area-card">
+      <span class="area-tag">Noida</span>
+      <div class="area-name">Noida Premium</div>
+      <div class="area-localities">Sector 50 · Sector 61/62 · Sector 93A · Sector 104 · Sector 137</div>
+      <div class="area-benefit">High apartment density — scalable care for residential societies</div>
+    </div>
+  </div>
+</section>
+
+<!-- FORM -->
+<section class="form-section" id="request-care">
+  <h2>We've Made It Easy For You To Find The Right Care</h2>
+  <p class="form-desc">Simply share your elderly loved one's care requirement and we shall find the right caregiver for you.</p>
+  <div class="form-wrap">
+    <div class="frow">
+      <div class="fg"><label>Your Name</label><input type="text" placeholder="Type your name"></div>
+      <div class="fg"><label>Phone Number</label><input type="tel" placeholder="Type your mobile number"></div>
+    </div>
+    <div class="fg"><label>Email</label><input type="email" placeholder="Type your email"></div>
+    <div class="fg">
+      <label>City / Area</label>
+      <select>
+        <option value="">Select your area</option>
+        <optgroup label="South Delhi">
+          <option>Vasant Kunj</option><option>Saket</option><option>Greater Kailash</option><option>Green Park</option><option>Defence Colony</option>
+        </optgroup>
+        <optgroup label="Dwarka – Janakpuri">
+          <option>Dwarka</option><option>Janakpuri</option><option>Uttam Nagar</option><option>Palam</option>
+        </optgroup>
+        <optgroup label="Gurugram">
+          <option>Golf Course Road</option><option>DLF Phase 1–4</option><option>DLF Phase 5</option><option>Sushant Lok</option><option>South City 1</option>
+        </optgroup>
+        <optgroup label="Noida">
+          <option>Sector 50</option><option>Sector 61/62</option><option>Sector 93A</option><option>Sector 104</option><option>Sector 137</option>
+        </optgroup>
+        <option>Other area in Delhi NCR</option>
+      </select>
+    </div>
+    <div class="fg"><label>Notes</label><textarea rows="3" placeholder="Type your requirements"></textarea></div>
+    <button class="btn-rcb" onclick="alert('Thank you! Our care coordinator will call you within 30 minutes.')">Request Call Back</button>
+    <p class="form-note">🔒 Your details are private and secure.</p>
+  </div>
+</section>
+
+<!-- WHY CHOOSE -->
+<section class="why-section">
+  <h2>Why Choose Us?</h2>
+  <div class="why-grid">
+    <div class="why-card">
+      <img class="why-icon-img" src="https://static.wixstatic.com/media/cf6559_f970d26f6bc747979b3894468d707dce~mv2.png/v1/fill/w_76,h_76,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Affordable%20Care%20%20Solutions.png" alt="Affordable">
+      <div class="why-title">Affordable Care Solutions</div>
+      <div class="why-desc">Transparent pricing across all NCR clusters. Competitive rates for patient attendants and elderly caregivers with no hidden charges.</div>
+    </div>
+    <div class="why-card">
+      <img class="why-icon-img" src="https://static.wixstatic.com/media/cf6559_f3c9c45bc51b4141ae5bd8d3c4dfe0e7~mv2.png/v1/fill/w_76,h_76,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Expert%20and%20Trained%20%20Caregivers.png" alt="Expert">
+      <div class="why-title">Expert and Trained Caregivers</div>
+      <div class="why-desc">Skilled female and male caretakers for home care. Certified nurses skilled in post-hospitalisation care, injections, and wound management.</div>
+    </div>
+    <div class="why-card">
+      <img class="why-icon-img" src="https://static.wixstatic.com/media/cf6559_19c3e078432c48ab859a0c19d50c1ebc~mv2.png/v1/fill/w_76,h_76,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Comprehensive%20%20Care.png" alt="Comprehensive">
+      <div class="why-title">Comprehensive Care</div>
+      <div class="why-desc">Tailored eldercare from daily assistance to medical support. Consistent care ensures your loved one's comfort and well-being.</div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews-section">
+  <h2>Over 1000+ Heartfelt Reviews</h2>
+  <div class="reviews-grid">
+    <div class="review-card">
+      <img class="review-stars-img" src="https://static.wixstatic.com/media/cf6559_d0e5374345694b33aeb7a50eb0fdecce~mv2.png/v1/fill/w_117,h_18,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/cf6559_d0e5374345694b33aeb7a50eb0fdecce~mv2.png" alt="5 stars">
+      <div class="review-quote">"</div>
+      <p class="review-text">Helpee is the best elder care service provider. My father had a bypass surgery. They sent an attendant who was very helpful and courteous — he helped my father through his recovery phase.</p>
+      <div class="reviewer">
+        <img class="reviewer-img" src="https://static.wixstatic.com/media/cf6559_69657b4276334c5b9928315811332073~mv2.png/v1/fill/w_46,h_46,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Delhi%20R%201.png" alt="Muheed Khan">
+        <div><div class="reviewer-name">Muheed Khan</div><div class="reviewer-city">Delhi</div></div>
+      </div>
+    </div>
+    <div class="review-card">
+      <img class="review-stars-img" src="https://static.wixstatic.com/media/cf6559_d0e5374345694b33aeb7a50eb0fdecce~mv2.png/v1/fill/w_117,h_18,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/cf6559_d0e5374345694b33aeb7a50eb0fdecce~mv2.png" alt="5 stars">
+      <div class="review-quote">"</div>
+      <p class="review-text">Reliable and very helpful organisation. You can trust them with your elders. My dad needed assistance post surgery and we are totally satisfied by their services.</p>
+      <div class="reviewer">
+        <img class="reviewer-img" src="https://static.wixstatic.com/media/cf6559_480cf9ad476247218727ec39414f23bb~mv2.png/v1/fill/w_46,h_46,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Delhi%20R%202.png" alt="Zeneb Khan">
+        <div><div class="reviewer-name">Zeneb Khan</div><div class="reviewer-city">Delhi</div></div>
+      </div>
+    </div>
+    <div class="review-card">
+      <img class="review-stars-img" src="https://static.wixstatic.com/media/cf6559_d0e5374345694b33aeb7a50eb0fdecce~mv2.png/v1/fill/w_117,h_18,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/cf6559_d0e5374345694b33aeb7a50eb0fdecce~mv2.png" alt="5 stars">
+      <div class="review-quote">"</div>
+      <p class="review-text">Excellent support given. We thank Ms. Anushka for all the prompt support and all the help given in such a short time. We wish them the best of luck.</p>
+      <div class="reviewer">
+        <img class="reviewer-img" src="https://static.wixstatic.com/media/cf6559_ac07b4b3ac134451b6d3b6f0513987d2~mv2.png/v1/fill/w_46,h_46,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Delhi%20R%203.png" alt="Sanjeev Balyan">
+        <div><div class="reviewer-name">Sanjeev Balyan</div><div class="reviewer-city">Delhi</div></div>
+      </div>
+    </div>
+  </div>
+  <a href="https://www.google.com/search?q=Helpee+Elder+Care+Delhi" target="_blank" class="view-more-reviews">View More Reviews</a>
+</section>
+
+<!-- APP -->
+<section class="app-section">
+  <h2>Your Dedicated Helpee Elder Care App</h2>
+  <p class="app-sub">Help us understand your elderly loved ones by updating a few details on the Helpee app.</p>
+  <div class="app-steps-grid">
+    <div class="app-step">
+      <img class="app-step-icon" src="https://static.wixstatic.com/media/cf6559_af0b02f23e1143f7a7c3090bcbda7871~mv2.png/v1/fill/w_62,h_62,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Group%201000002918.png" alt="">
+      <div class="app-step-title">Create your elder's profile</div>
+      <div class="app-step-desc">Share your loved one's health details and care requirements.</div>
+    </div>
+    <div class="app-step">
+      <img class="app-step-icon" src="https://static.wixstatic.com/media/cf6559_b424625b74a848f2af603fe9225cb4e2~mv2.png/v1/fill/w_62,h_62,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Group%201000002917.png" alt="">
+      <div class="app-step-title">Find the right care service</div>
+      <div class="app-step-desc">Discover caregivers and nurses in your cluster.</div>
+    </div>
+    <div class="app-step">
+      <img class="app-step-icon" src="https://static.wixstatic.com/media/cf6559_f062aba6e5344817a2a3bfaa4212cc4c~mv2.png/v1/fill/w_62,h_62,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Group%201000002920.png" alt="">
+      <div class="app-step-title">Personalised Care</div>
+      <div class="app-step-desc">Get personalised care, activities, and product recommendations.</div>
+    </div>
+    <div class="app-step">
+      <img class="app-step-icon" src="https://static.wixstatic.com/media/cf6559_7968e2e5907943d28ac224eec46348ba~mv2.png/v1/fill/w_62,h_62,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Group%201000002921.png" alt="">
+      <div class="app-step-title">Your Care summary</div>
+      <div class="app-step-desc">View detailed summaries, payment info, and attendance records.</div>
+    </div>
+    <div class="app-step">
+      <img class="app-step-icon" src="https://static.wixstatic.com/media/cf6559_aae1dcf0c5c54c01ad079a8d3daf5b0d~mv2.png/v1/fill/w_62,h_62,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Group%201000002919.png" alt="">
+      <div class="app-step-title">View Live Care Insights</div>
+      <div class="app-step-desc">Track daily tasks and basic health vitals in real time.</div>
+    </div>
+  </div>
+</section>
+
+<!-- SEO TEXT -->
+<section class="seo-section">
+  <h2>Care Services at Home in Delhi NCR</h2>
+  <p>Finding trusted senior home care services in Delhi NCR can be tremendously simplified with the right support. Helpee specialises in providing caregiving services tailored to meet specific needs — whether you require regular medical attention, elderly companionship, or technical nursing care — across South Delhi, Dwarka–Janakpuri, Gurugram, and Noida.</p>
+  <h3>Types of In-Home Care Services in Delhi NCR:</h3>
+  <h4>Elder Care Services</h4>
+  <p>Helpee elder care focuses on providing elderly people with both medical monitoring and daily care across all four priority clusters.</p>
+  <h4>Home Nursing Services</h4>
+  <p>Our home nursing is conducted by trained and experienced nurses providing injections, wound dressing, IV drips, and vital observations.</p>
+  <h4>Post-Operative Care at Home</h4>
+  <p>Helpee post-operative care ensures patients recover safely at home, reducing the risk of infection and complications after surgery.</p>
+  <h4>Dementia and Memory Care Support</h4>
+  <p>Dependable memory care support and personalised engagement programs for dementia patients across Delhi NCR.</p>
+  <h4>Critical Care Nursing at Home</h4>
+  <p>Critical care nursing by ICU-trained specialists — consistent monitoring of vital signs and required medications administered as needed.</p>
+  <h3>How to Book Caregiving Services in Delhi NCR?</h3>
+  <ul>
+    <li><strong>Reach Out to Us:</strong> Call, visit our website, or WhatsApp to discuss your needs.</li>
+    <li><strong>Needs Assessment:</strong> Our care coordinator assesses medical and personal needs.</li>
+    <li><strong>Customised Care Plan:</strong> We design a specific caregiving plan for the individual patient.</li>
+    <li><strong>Caregiver Assignment:</strong> An expert nurse or caregiver is assigned from your nearest cluster.</li>
+    <li><strong>Ongoing Support:</strong> Regular visits and adjustments to ensure a smooth experience.</li>
+  </ul>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section">
+  <h2>Frequently Asked Questions</h2>
+  <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Do you provide elder care services across Delhi NCR, Gurugram, and Noida?</div><div class="faq-a">Yes. Helpee currently operates across four priority clusters: South Delhi (Vasant Kunj, Saket, Greater Kailash, Green Park, Defence Colony), Dwarka–Janakpuri (Dwarka, Janakpuri, Uttam Nagar, Palam), Gurugram Premium (Golf Course Road, DLF Phases 1–5, Sushant Lok, South City 1), and Noida Premium (Sectors 50, 61/62, 93A, 104, 137).</div></div>
+  <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">How can I find reliable and trustworthy caregivers in Delhi?</div><div class="faq-a">All our caregivers undergo rigorous background checks including police verification and extensive medical training. We carefully match caregivers with clients based on skills, experience, and personality. You can also track attendance and care logs live through the Helpee app.</div></div>
+  <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What is the cost of a caregiver for elders at home in Delhi?</div><div class="faq-a">Caregiving services without medical needs start from ₹1,250 for a 10-hour shift. A 24-hour live-in caregiver starts from ₹1,500. Hygiene care (2 hours) starts from ₹800 per visit. A one-time ₹2,500 registration fee applies for first-time bookings.</div></div>
+  <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">How do I book post-operative care at home in Delhi?</div><div class="faq-a">Fill the form above or WhatsApp/call us. Our care coordinator will reach out within 30 minutes. Post-operative care starts from ₹1,850 for a 10-hour shift and ₹2,550 for 24 hours.</div></div>
+  <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What are the charges for bedridden care at home in Delhi?</div><div class="faq-a">A 10-hour bedridden care service starts from ₹1,250 per shift. 24-hour live-in bedridden care starts from ₹1,500 per shift.</div></div>
+  <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Are there any additional charges beyond the caregiving fees?</div><div class="faq-a">A one-time ₹2,500 registration fee applies for first-time bookings. This covers caregiver background verification, smooth service deployment, and a free replacement guarantee. We are fully transparent — no hidden fees.</div></div>
+  <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Does Helpee provide nurse visit services in Delhi NCR?</div><div class="faq-a">Yes. Our registered nurses provide wound care, medication management (oral, injectable, IV), chronic disease monitoring, post-surgical care, injections, catheter care, and IV therapy — all at home. Nurse visit charges range from ₹650 to ₹1,200 per visit.</div></div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-logo-wrap">
+        <img src="https://static.wixstatic.com/media/6158ef_069239e802ea4cde90688d857dcff5d1~mv2.png/v1/fill/w_103,h_50,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/6158ef_069239e802ea4cde90688d857dcff5d1~mv2.png" alt="Helpee">
+        <span class="footer-logo-tm">TM</span>
+      </div>
+      <p class="footer-tagline">We've built the Helpee Platform with the sole intention of providing exceptional and reliable care for seniors.</p>
+      <div class="footer-contact">
+        <p>Customer Care: <a href="tel:+919003330286">+91-900-333-0286</a></p>
+        <p>WhatsApp: <a href="https://wa.me/919043943995">+91-904-394-3995</a></p>
+        <p>Email: <a href="mailto:team@helpee.in">team@helpee.in</a></p>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Cities Available</h4>
+      <ul>
+        <li><a href="#">Helpee Bengaluru</a></li>
+        <li><a href="#">Helpee Chennai</a></li>
+        <li><a href="#">Helpee Delhi</a></li>
+        <li><a href="#">Helpee Hyderabad</a></li>
+        <li><a href="#">Helpee Mumbai</a></li>
+        <li><a href="#">Helpee Pune</a></li>
+        <li><a href="#">Helpee Ahmedabad</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Market Place Agreement</a></li>
+        <li><a href="#">Terms &amp; Conditions</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Address</h4>
+      <p style="font-size:0.8rem;line-height:1.7">338, 3rd A Main Road<br>HRBR Layout<br>Bengaluru - 43</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Helpee Health Tech PVT. LTD.</span>
+  </div>
+</footer>
+
+<a href="https://wa.me/919043943995" target="_blank" class="float-wa" title="Chat on WhatsApp">💬</a>
+
+</body>
+</html>
